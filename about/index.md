@@ -7,8 +7,6 @@ logo: 'assets/images/ghost.png'
 current: about
 ---
 
-This is a demo blog for Ghost, it contains dummy content which allows you to click around and see what a Ghost blog running the default theme looks like.
+Welcome to Hear That Snap Music Publishing.
 
-We use this for testing and for reference!
-
-If you'd like to set up your own blog, head on over to [https://ghost.org](https://ghost.org) and sign up.
+Based in Lake County, Illinois, Hear That Snap Music Publishing was created in 2016 by AJ Hanson and Nick Noel as a way to release their original music from their band Bluetail. Hear That Snap currently exists as an umbrella company to release Nick and AJ's projects. However, we are open to collaborating with any local artists between Milwaukee and Chicago that are new to the music industry and need some honest guidance to release their projects. We are more interested in helping artists that started similarly to us. If you have never released your own music, don't want to travel far, or don't have a big budget, we can help. We do not have a professional level studio, but we do have equipment, recording, mixing, mastering capabilities, good room treatment, and most importantly, we care about your art.
