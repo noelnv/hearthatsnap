@@ -9,7 +9,7 @@ language: 'en-us'
 # Website info
 name: 'Hear That Snap'
 description: "Indie Microlabel created for artists, by artists."
-
+logoCredit: "Drum by Hea Poh Lin from the Noun Project"
 # Author's info
 author: 'Hear That Snap'
 # edit 'categories' in the front matter of every post to match this username
