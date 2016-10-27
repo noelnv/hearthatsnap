@@ -7,6 +7,6 @@ services:
     ports:
       - "4000:4000"
     
+    # Include a volume if you be developin
     # volumes:
-      # - ./src:/ohm/src
-
+      # - ./jekyll:/jekyll
