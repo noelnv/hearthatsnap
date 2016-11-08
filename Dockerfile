@@ -9,7 +9,7 @@ RUN gem install jekyll bundler
 RUN gem install s3_website
 
 RUN mkdir /jekyll
-VOLUME ["/jekyll"]
+# VOLUME ["/jekyll"]
 COPY jekyll /jekyll
 COPY ./deploy.sh /
 RUN chmod +x /deploy.sh
