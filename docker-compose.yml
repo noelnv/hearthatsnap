@@ -8,5 +8,5 @@ services:
       - "4000:4000"
     
     # Include a volume if you be developin
-    # volumes:
-      # - ./jekyll:/jekyll
+    volumes:
+      - ./jekyll:/jekyll
